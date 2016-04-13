@@ -1,1 +1,1 @@
-![](https://goo.gl/photos/nu1GbeZG7cnPGD4r5)
+![](https://goo.gl/photos/QKYLgLLaJLd8nxLbA)
